@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 500" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e1ebd8"/><stop offset=".75" stop-color="#fcf0d2"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffdf91"/><stop offset="1" stop-color="#eda254"/>
+    </linearGradient>
+    <clipPath id="window"><path d="M58 458V225a212 212 0 0 1 424 0v233Z"/></clipPath>
+    <g id="leaf">
+      <path d="M0 0Q-65-12-74-87Q-4-70 0 0" fill="currentColor"/>
+      <path d="M-59-68Q-19-33 0 0" stroke="#eef3cd" stroke-width="1.6" opacity=".65"/>
+    </g>
+    <g id="spray" stroke="#326147" stroke-width="3">
+      <path d="M0 0Q30-68 5-157"/>
+      <g stroke="none">
+        <use href="#leaf" transform="translate(10 -33) scale(.66)"/>
+        <use href="#leaf" transform="translate(15 -61) scale(-.71 .71)"/>
+        <use href="#leaf" transform="translate(16 -99) scale(.55)"/>
+        <use href="#leaf" transform="translate(12 -127) scale(-.48 .48)"/>
+        <use href="#leaf" transform="translate(6 -153) rotate(20) scale(.48)"/>
+      </g>
+    </g>
+    <g id="star" fill="#bd7e3c"><path d="M0-13Q1 0 10 0Q1 1 0 13Q-1 1-10 0Q-1 0 0-13"/></g>
+  </defs>
+  <g clip-path="url(#window)">
+    <path fill="url(#sky)" d="M0 0h540v460H0z"/>
+    <circle cx="270" cy="143" r="79" stroke="#fffdf3" stroke-width="1.5"/>
+    <circle cx="270" cy="143" r="57" fill="url(#sun)"/>
+    <path d="M30 259Q135 222 290 338T550 341V460H0Z" fill="#cad7a6"/>
+    <path d="M0 426C182 395 354 222 538 236V460H0" fill="#9bb793"/>
+    <path d="M0 320Q191 290 495 444V460H0" fill="#749873"/>
+    <path d="M0 461Q395 311 540 337V470H0" fill="#467459"/>
+    <path d="M0 418Q196 351 544 458H0" fill="#214e39"/>
+  </g>
+  <use href="#spray" color="#356b50" transform="translate(112 423) rotate(-26) scale(1.08)"/>
+  <use href="#spray" color="#214e39" transform="translate(427 418) rotate(26) scale(-1.03 1.03)"/>
+  <path d="M268 449Q261 348 270 246" stroke="#134d36" stroke-width="10" stroke-linecap="round"/>
+  <path d="M270 288Q143 278 150 151Q258 168 270 288" fill="#467e54"/>
+  <path d="M269 288Q248 176 387 147Q392 278 269 288" fill="#194f38"/>
+  <path d="M271 395Q161 390 133 277Q250 277 271 395" fill="#b0ce82"/>
+  <path d="M268 372Q278 269 406 255Q385 363 268 372" fill="#38744d"/>
+  <path d="M176 184Q228 219 269 285Q307 215 362 178M163 300Q224 340 268 394M268 372Q313 324 375 277" stroke="#eef5bc" stroke-width="2" opacity=".8"/>
+  <use href="#spray" color="#173f30" transform="translate(162 456) rotate(-12) scale(.64)"/>
+  <use href="#spray" color="#9dbf77" transform="translate(370 458) rotate(10) scale(-.66 .66)"/>
+  <path d="M57 459Q138 391 267 431Q405 377 483 459Z" fill="#164532"/>
+  <g fill="#ffd98b"><circle cx="113" cy="352" r="6"/><circle cx="98" cy="366" r="4"/><circle cx="433" cy="298" r="6"/><circle cx="448" cy="308" r="4"/></g>
+  <use href="#star" x="144" y="113"/><use href="#star" x="417" y="211"/>
+  <use href="#star" transform="translate(390 103) scale(.62)"/>
+  <use href="#star" transform="translate(112 219) scale(.58)"/>
+</svg>
